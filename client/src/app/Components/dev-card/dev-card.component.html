@@ -1,0 +1,52 @@
+<div class="user-box" *ngIf="userData">
+  <div class="leftSide">
+      <img id="userPic" src="{{ userData['avatar_url'] }}" alt="" />
+      <div id="userBio">{{ userData.bio }}</div>
+  </div>
+  <div class="rightSide">
+    <div class="row">
+      <div class="dataLabel">username</div>
+      <div class="actualData">{{ userData.username }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">name</div>
+      <div class="actualData">{{ userData.name }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">location</div>
+      <div class="actualData">{{ userData.location }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">titles</div>
+      <div class="actualData">{{ userData.titles }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">fav language</div>
+      <div class="actualData">{{ userData["favorite-language"] }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">total stars</div>
+      <div class="actualData">{{ userData["total-stars"] }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">highest star count</div>
+      <div class="actualData">{{ userData["highest-starred"] }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">public repos</div>
+      <div class="actualData">{{ userData["public-repos"] }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">perfect repos</div>
+      <div class="actualData">{{ userData["perfect-repos"] }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">followers</div>
+      <div class="actualData">{{ userData.followers }}</div>
+    </div>
+    <div class="row">
+      <div class="dataLabel">following</div>
+      <div class="actualData">{{ userData.following }}</div>
+    </div>
+  </div>
+</div>

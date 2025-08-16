@@ -1,0 +1,52 @@
+.user-box {
+  margin-top: 5vh;
+  display: flex;
+  /*flex-direction: column;*/
+  border: solid 1px;
+  border-radius: 10px;
+  padding: 10px;
+  width: 30vw;
+  min-width: 40vw;
+  min-height: 400px;
+}
+
+.leftSide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.rightSide {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.row {
+  display: flex;
+  /*:width: ;*/
+}
+
+#userPic {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: solid 1px;
+}
+
+.dataLabel {
+  background-color: #E1F1FF;
+  border-radius: 10px;
+  border: solid 1px;
+  padding: 4px;
+  width: 150px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.actualData {
+  width: 150px;
+  text-align: center;
+}

@@ -3,11 +3,13 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 20vh;
+    margin-top: 8vh;
+    height: 100%;
   "
 >
   <app-text-input (usernameChange)="receiveUsername($event)"></app-text-input>
   <br />
   <br />
   <button class="submit-button" (click)="onSubmit()">Inspect</button>
+  <app-dev-card *ngIf="userData" [userData]="userData"></app-dev-card>
 </div>

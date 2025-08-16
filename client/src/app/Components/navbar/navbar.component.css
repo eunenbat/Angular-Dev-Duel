@@ -1,8 +1,16 @@
 .link {
-font-family: 'Nunito';
-font-style: normal;
-font-weight: 700;
-font-size: 48px;
-text-align: center;
-color: #581DFF;
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  text-align: center;
+  color: #581dff;
+}
+
+a {
+  text-decoration: none;
+}
+
+a.active h1 {
+  color: #E38B06;
 }

@@ -3,3 +3,7 @@
   height: 10vh;
   margin: 0 10% 0 10%;
 }
+
+:host {
+  font-family: Roboto;
+}
