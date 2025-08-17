@@ -3,7 +3,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 20vh;
+    margin-top: 8vh;
+    /*height: 100vh;*/
   "
 >
   <div style="display: flex; flex-direction: row">
@@ -16,6 +17,28 @@
     ></app-text-input>
   </div>
   <br />
-  <br />
-  <button class="submit-button" (click)="onSubmit()">Duel</button>
+  <!-- <br /> -->
+  <button class="submit-button" (click)="onSubmit()">Duel</button><br />
+  <h3 *ngIf="winner === null" id="tieText">TIE</h3>
+
+  <div class="duel-interface">
+    <div class="leftDev">
+      <h3 class="winnerText" *ngIf="winner && winner === 1">WINNER</h3>
+      <h3 class="winnerText" *ngIf="winner && winner === 2">&nbsp;</h3>
+      <app-dev-card
+        *ngIf="userDataDuel"
+        [userData]="userDataDuel[0]"
+        [devComp]="dev1Comp"
+      ></app-dev-card>
+    </div>
+    <div class="rightDev">
+      <h3 class="winnerText" *ngIf="winner && winner === 1">&nbsp;</h3>
+      <h3 class="winnerText" *ngIf="winner && winner === 2">WINNER</h3>
+      <app-dev-card
+        *ngIf="userDataDuel"
+        [userData]="userDataDuel[1]"
+        [devComp]="dev2Comp"
+      ></app-dev-card>
+    </div>
+  </div>
 </div>

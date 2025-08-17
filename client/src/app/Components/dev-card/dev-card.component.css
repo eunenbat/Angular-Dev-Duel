@@ -50,3 +50,8 @@
   width: 150px;
   text-align: center;
 }
+
+.highlight {
+  background-color: #4CAF50;
+  border-radius: 10px;
+}

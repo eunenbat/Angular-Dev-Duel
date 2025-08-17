@@ -1,4 +1,5 @@
 import { Component, OnInit, Input } from '@angular/core';
+import comparisonModel from 'src/app/models/comparisonModel';
 import userModel from 'src/app/models/userModel';
 
 @Component({
@@ -13,4 +14,5 @@ export class DevCardComponent implements OnInit {
   ngOnInit(): void {
   }
   @Input() userData?: userModel;
+  @Input() devComp?: comparisonModel;
 }
